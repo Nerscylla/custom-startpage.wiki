@@ -1,0 +1,2 @@
+Welcome to the custom-startpage wiki!
+This is the place where I host my custom startpage for my browser so that its easyer to use on multiple browsers and devices. I don't really advise anyone to use this, since i dont realy have a lot of configuration options yet, but if you want to, you can still fork the repo and just edit the html to include your bookmarks or just use it if you want the same bookmarks as me.
